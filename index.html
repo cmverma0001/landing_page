@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CGC_FOODS — Fresh Street Flavours</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#FF6B35;--dark:#0f1724;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Arial,sans-serif;margin:0;color:var(--dark);background:#fff}
+    .hero{
+      min-height:72vh;
+      display:flex;align-items:center;justify-content:center;
+      background-image:linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.35)), url('images/Food backgroundphoto.jpg');
+      background-size:cover;background-position:center;position:relative;color:#fff;padding:6rem 1rem;
+    }
+    .container{max-width:1100px;margin:0 auto;width:100%}
+    .nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:2rem}
+    .brand{display:flex;gap:.6rem;align-items:center}
+    .brand .logo{width:52px;height:52px;border-radius:10px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,0.35)}
+    .brand h1{margin:0;font-size:1.2rem;letter-spacing:0.6px}
+    .cta{display:flex;gap:.6rem}
+    .btn{background:var(--accent);color:#fff;padding:.6rem 1rem;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn.ghost{background:transparent;border:1px solid rgba(255,255,255,0.25)}
+
+    .hero-grid{display:grid;grid-template-columns:1fr 420px;gap:2rem;align-items:center}
+    .hero-text h2{font-size:2.4rem;margin:0 0 .6rem}
+    .hero-text p{color:rgba(255,255,255,0.9);margin:0 0 1.2rem;line-height:1.5}
+    .search{display:flex;gap:.5rem;background:rgba(255,255,255,0.95);padding:.5rem;border-radius:12px}
+    .search input{flex:1;border:0;padding:.7rem;border-radius:8px;font-size:1rem}
+    .search button{background:var(--dark);color:#fff;border:0;padding:.7rem 1rem;border-radius:8px}
+
+    .card-hero{background:rgba(255,255,255,0.95);padding:1rem;border-radius:14px;color:var(--dark);box-shadow:0 8px 28px rgba(2,6,23,0.12)}
+    .card-hero img{width:100%;height:200px;object-fit:cover;border-radius:10px}
+    .small{font-size:.9rem;color:var(--muted)}
+
+    /* features */
+    .features{padding:4rem 1rem}
+    .features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:1100px;margin:0 auto}
+    .feature{background:#fff;padding:1.25rem;border-radius:12px;border:1px solid #eee;text-align:center}
+    .feature h3{margin:.6rem 0}
+
+    /* menu strip */
+    .menu-strip{background:linear-gradient(90deg, #fff 0%, #fff 70%, rgba(255,255,255,0.95) 100%);padding:3rem 1rem}
+    .menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:1100px;margin:0 auto}
+    .menu-item{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 6px 20px rgba(8,15,30,0.06);border:1px solid #f1f1f1}
+    .menu-item img{width:100%;height:180px;object-fit:cover;display:block}
+    .menu-item .meta{padding:1rem}
+    .menu-item h4{margin:.2rem 0}
+    .menu-item p{margin:0;color:var(--muted);font-size:.9rem}
+
+    /* footer */
+    footer{background:#0b1220;color:#fff;padding:2rem 1rem}
+    .footer-grid{max-width:1100px;margin:0 auto;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    .small-print{color:#98a1b3;font-size:.9rem}
+
+    /* responsive */
+    @media (max-width:900px){.hero-grid{grid-template-columns:1fr;}.menu-grid{grid-template-columns:1fr 1fr}.features-grid{grid-template-columns:1fr 1fr}}
+    @media (max-width:520px){.menu-grid{grid-template-columns:1fr}.brand h1{display:none}.hero-text h2{font-size:1.6rem}.card-hero img{height:150px}}
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <nav class="nav">
+        <div class="brand">
+          <div class="logo"><img src="images/momos.jpg" alt="CGC_FOODS logo" style="width:100%;height:100%;object-fit:cover"></div>
+          <div>
+            <h1>CGC_FOODS</h1>
+            <div class="small">Street food. Made with love.</div>
+          </div>
+        </div>
+        <div class="cta">
+          <button class="btn">Order Now</button>
+          <button class="btn ghost">Contact</button>
+        </div>
+      </nav>
+
+      <div class="hero-grid">
+        <div class="hero-text">
+          <h2>Fresh. Fast. Unforgettable street flavours.</h2>
+          <p>CGC_FOODS brings your favourite local snacks — from steaming momos to buttery pav bhaji and crunchy vada pav — crafted with premium ingredients and served piping hot.</p>
+
+          <div class="search" role="search" aria-label="Find food">
+            <input type="text" placeholder="Search dishes, e.g. momos, pav bhaji, vada pav" aria-label="Search dishes">
+            <button aria-label="Search">Find</button>
+          </div>
+
+          <div style="margin-top:1rem;display:flex;gap:.75rem;align-items:center">
+            <span class="small">Fast delivery • Freshly prepared • Secure payments</span>
+          </div>
+        </div>
+
+        <aside class="card-hero">
+          <img src="images/pav bhaji.jpg" alt="Pav Bhaji">
+          <h3 style="margin:0.6rem 0">Featured: Classic Pav Bhaji</h3>
+          <p class="small">Buttery pav served with rich, slow-cooked bhaji, topped with a dollop of butter. Perfect for sharing.</p>
+          <div style="display:flex;gap:.5rem;margin-top:1rem">
+            <button class="btn">Order Pav Bhaji</button>
+            <button class="btn" style="background:#333">View Menu</button>
+          </div>
+        </aside>
+      </div>
+
+    </div>
+  </header>
+
+  <section class="features">
+    <div class="container">
+      <h2 style="margin:0 0 1rem">Why CGC_FOODS?</h2>
+      <div class="features-grid" role="list">
+        <div class="feature" role="listitem">
+          <strong>Authentic Recipes</strong>
+          <p>Our team cooks street recipes that have been tested and loved by thousands of customers.</p>
+        </div>
+        <div class="feature" role="listitem">
+          <strong>Quality Ingredients</strong>
+          <p>We use locally sourced produce and premium spices — no shortcuts.</p>
+        </div>
+        <div class="feature" role="listitem">
+          <strong>Fast Delivery</strong>
+          <p>Order online and get your meal within 30–45 minutes in our delivery zone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-strip">
+    <div class="container">
+      <h2 style="margin:0 0 1rem">Popular Picks</h2>
+      <div class="menu-grid">
+        <article class="menu-item">
+          <img src="images/momos.jpg" alt="Steamed Momos">
+          <div class="meta">
+            <h4>Steamed Momos</h4>
+            <p>Handmade, juicy dumplings served with spicy chilli oil and creamy dip.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/pav bhaji.jpg" alt="Pav Bhaji">
+          <div class="meta">
+            <h4>Classic Pav Bhaji</h4>
+            <p>Rich vegetable bhaji, extra butter, and toasted pav — street comfort food at its best.</p>
+          </div>
+        </article>
+
+        <article class="menu-item">
+          <img src="images/VadaPav.jpg" alt="Vada Pav">
+          <div class="meta">
+            <h4>Spicy Vada Pav</h4>
+            <p>Crispy potato fritter, herby chutney, and soft bun — quick, bold, and delicious.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <h3 style="margin:0 0 .4rem">CGC_FOODS</h3>
+        <div class="small-print">Street food startup • Fresh, fast, friendly</div>
+      </div>
+      <div>
+        <strong>Contact</strong>
+        <div class="small-print">hello@cgc_foods.example • +91 98765 43210</div>
+      </div>
+      <div>
+        <strong>Address</strong>
+        <div class="small-print">Demo Street Kitchen, Mumbai — Delivery across selected zones</div>
+      </div>
+    </div>
+    <div style="max-width:1100px;margin:1rem auto 0;color:#9aa4b8;font-size:.85rem">© CGC_FOODS 2025 — Built for food lovers.</div>
+  </footer>
+
+</body>
+</html>
